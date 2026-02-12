@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Construction Tax Strategies Database - Tactical Accounting</title>
+    <title>Tactical Accounting - Construction Tax Strategies Database</title>
+    <meta name="description" content="Underutilized tax strategies for roofing and construction companies. Section 179D, fuel tax credits, retainage deferral, and 6 more high-value strategies.">
     <style>
         * {
             margin: 0;
@@ -51,7 +52,7 @@
         
         h3 {
             color: #34495e;
-            margin-top: 30px;
+            margin-top: 20px;
             margin-bottom: 15px;
             font-size: 1.5em;
         }
@@ -64,55 +65,89 @@
             border-left: 5px solid #1a73e8;
         }
         
-        .hook {
+        .strategy-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .priority-badge {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+        
+        .secondary-badge {
+            background: #ff9800;
+        }
+        
+        .benefit-box {
             background: #fff3cd;
             padding: 15px;
             border-radius: 5px;
             margin: 15px 0;
             border-left: 4px solid #ffc107;
             font-weight: 600;
-            font-style: italic;
         }
         
-        .segment {
-            display: inline-block;
+        .trigger-box {
             background: #e3f2fd;
-            padding: 5px 12px;
-            margin: 5px 5px 5px 0;
-            border-radius: 20px;
-            font-size: 0.9em;
-            color: #1565c0;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            border-left: 4px solid #2196f3;
         }
         
-        .savings {
+        .value-box {
             background: #c8e6c9;
             padding: 15px;
             margin: 15px 0;
             border-radius: 5px;
             border-left: 4px solid #4caf50;
+            font-weight: 600;
         }
         
-        .complexity {
+        .awareness {
             display: inline-block;
-            padding: 5px 15px;
-            border-radius: 20px;
+            background: #ffebee;
+            color: #c62828;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
             font-weight: 600;
-            font-size: 0.9em;
-            margin: 10px 0;
+            margin: 5px 0;
         }
         
-        .easy { background: #c8e6c9; color: #2e7d32; }
-        .moderate { background: #fff9c4; color: #f57f17; }
-        .high { background: #ffccbc; color: #d84315; }
-        .very-high { background: #f8bbd0; color: #c2185b; }
+        .selection-rule {
+            background: #f3e5f5;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 5px solid #9c27b0;
+        }
         
-        .urgent {
+        .avoid-box {
             background: #ffebee;
-            padding: 15px;
-            border-radius: 5px;
-            border-left: 4px solid #f44336;
-            margin: 15px 0;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 5px solid #f44336;
+        }
+        
+        .universal-badge {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.75em;
             font-weight: 600;
+            margin-left: 10px;
         }
         
         ul {
@@ -149,307 +184,501 @@
             font-size: 0.9em;
         }
         
-        .toc {
+        .template-example {
             background: #f8f9fa;
             padding: 20px;
             border-radius: 5px;
             margin: 20px 0;
+            border: 2px dashed #6c757d;
         }
         
-        .toc a {
-            color: #1a73e8;
-            text-decoration: none;
-            display: block;
-            margin: 8px 0;
-        }
-        
-        .toc a:hover {
-            text-decoration: underline;
+        .data-attr {
+            opacity: 0;
+            position: absolute;
+            pointer-events: none;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>🏗️ Construction Tax Strategies Database</h1>
-        <p class="subtitle">Tactical Accounting - Roofing & Construction Companies (20-200 Employees)</p>
+        <h1>🏗️ Tactical Accounting Tax Strategies</h1>
+        <p class="subtitle">Underutilized Strategies for Roofing & Construction Companies (20-200 Employees, $5M-$50M Revenue)</p>
         
         <div class="nav">
-            <a href="#equipment">Equipment & Depreciation</a>
-            <a href="#credits">Tax Credits</a>
-            <a href="#entity">Entity Structure</a>
-            <a href="#cashflow">Cash Flow</a>
-            <a href="#deductions">Deductions</a>
-            <a href="#state">State-Specific</a>
+            <a href="#tier1">Tier 1 Strategies</a>
+            <a href="#tier2">Tier 2 Strategies</a>
+            <a href="#selection">Selection Logic</a>
+            <a href="#avoid">Strategies to Avoid</a>
+            <a href="#regional">Regional Priorities</a>
         </div>
 
-        <div class="urgent">
-            ⚠️ <strong>2025 LAW CHANGES:</strong> 100% Bonus Depreciation permanently restored (was 40%). Section 179 doubled to $2.5M. Section 179D deadline: construction must start before June 30, 2026.
+        <div class="selection-rule">
+            <h3>🎯 Strategy Selection Priority</h3>
+            <p><strong>TIER 1 (Always Suggest If Signal Present):</strong> Section 179D, Fuel Tax Credits, Retainage Deferral, Bad Debt Look-Back, Per Diem, Augusta Rule, LIFO</p>
+            <p style="margin-top: 10px;"><strong>TIER 2 (Only If Strong Signal):</strong> R&D Credits (design-build only), Cost Segregation (owns buildings only)</p>
+            <p style="margin-top: 10px;"><strong>AVOID COMPLETELY:</strong> Bonus depreciation, WOTC, S-corp salary, Section 199A, vehicle mileage, home office, cell phones (60%+ awareness - too common)</p>
         </div>
 
-        <h2 id="equipment">Equipment & Depreciation Strategies</h2>
+        <h2 id="tier1">Tier 1: High-Priority Underutilized Strategies</h2>
 
-        <div class="strategy">
-            <h3>Strategy 1: 100% Bonus Depreciation - Back and Better Than Ever</h3>
-            
-            <div class="hook">
-                💡 "Did you know 100% bonus depreciation was permanently restored in January 2025 — meaning you can write off 100% of equipment purchases instead of the 40% most contractors are planning for?"
+        <!-- Strategy 1: Section 179D -->
+        <div class="strategy" data-strategy-id="179d" data-tier="1" data-awareness="5-10%">
+            <div class="strategy-header">
+                <h3>1. Section 179D Designer Allocation</h3>
+                <span class="priority-badge">⭐⭐⭐ TOP PRIORITY</span>
             </div>
             
-            <p><strong>Target Segments:</strong></p>
-            <span class="segment">CEO-led (20-50 employees)</span>
-            <span class="segment">2-4 franchises (50-100 employees)</span>
-            <span class="segment">5+ franchises (100-200 employees)</span>
+            <span class="awareness">Awareness: 5-10%</span>
             
-            <p style="margin-top: 15px;"><strong>Detailed Explanation:</strong></p>
-            <p>Under the One Big Beautiful Bill Act signed January 20, 2025, 100% bonus depreciation was permanently restored for property acquired and placed in service after January 19, 2025. This reversed the scheduled phase-down (60% in 2024, 40% in 2025). Any new or used equipment, vehicles, and qualified property with a recovery period of 20 years or less now qualifies for immediate 100% deduction.</p>
+            <div class="value-box">
+                💰 Value: $100K-$500K per project
+            </div>
             
-            <p style="margin-top: 15px;"><strong>Qualification Triggers:</strong></p>
-            <ul>
-                <li>Any property acquired after 1/19/2025</li>
-                <li>New or used equipment (must be first use by taxpayer)</li>
-                <li>Tangible property with ≤20-year recovery period</li>
-                <li>No dollar limit (unlike Section 179)</li>
+            <p style="margin: 15px 0;"><strong>What It Is:</strong></p>
+            <p>Contractors who provide technical specifications or design work on government/nonprofit buildings can get allocated deductions from the tax-exempt owner at $5.81/sq ft. Most contractors don't know they can claim deductions on their CLIENT'S building.</p>
+            
+            <div class="trigger-box">
+                <strong>🎯 Suggest When (Triggers):</strong>
+                <ul style="margin-top: 10px;">
+                    <li>Any portfolio evidence of schools, hospitals, government buildings, churches in last 4 years</li>
+                    <li>ANY institutional or nonprofit project work visible</li>
+                    <li>Design-build on government projects</li>
+                    <li>Technical specifications provided on tax-exempt buildings</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-box" data-benefit-text="Get allocated $5/sq ft deductions from government clients on projects you already completed—most contractors don't know they can claim deductions from tax-exempt entities' buildings (deadline June 30, 2026)">
+                <strong>📧 Email Benefit Line:</strong><br>
+                "Get allocated $5/sq ft deductions from government clients on projects you already completed—most contractors don't know they can claim deductions from tax-exempt entities' buildings (deadline June 30, 2026)"
+            </div>
+            
+            <p style="margin: 15px 0; padding: 15px; background: #ffebee; border-radius: 5px; border-left: 4px solid #f44336;">
+                <strong>⚠️ CRITICAL DEADLINE:</strong> Construction must START before June 30, 2026 to qualify.
+            </p>
+        </div>
+
+        <!-- Strategy 2: Fuel Tax Credits -->
+        <div class="strategy" data-strategy-id="fuel-credits" data-tier="1" data-awareness="8-12%" data-universal="true">
+            <div class="strategy-header">
+                <h3>2. Fuel Tax Credits (Form 4136) <span class="universal-badge">UNIVERSAL</span></h3>
+                <span class="priority-badge">⭐⭐⭐ TOP PRIORITY</span>
+            </div>
+            
+            <span class="awareness">Awareness: 8-12%</span>
+            
+            <div class="value-box">
+                💰 Value: $10K-$50K annually
+            </div>
+            
+            <p style="margin: 15px 0;"><strong>What It Is:</strong></p>
+            <p>Federal diesel tax ($0.243/gallon) is refundable for off-highway equipment use. Every gallon in generators, compressors, welders, portable heaters = $0.243 cash credit. Construction companies leave this on the table because they don't track fuel separately.</p>
+            
+            <div class="trigger-box">
+                <strong>🎯 Suggest When (Triggers):</strong>
+                <ul style="margin-top: 10px;">
+                    <li><strong>ALWAYS / UNIVERSAL</strong> - Every contractor uses generators, compressors, or portable equipment</li>
+                    <li>No specific signal required - applies to all construction companies</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-box" data-benefit-text="Claim $0.24/gallon fuel tax credits on generators and compressors—most contractors never file Form 4136 for off-highway equipment use">
+                <strong>📧 Email Benefit Line:</strong><br>
+                "Claim $0.24/gallon fuel tax credits on generators and compressors—most contractors never file Form 4136 for off-highway equipment use"
+            </div>
+        </div>
+
+        <!-- Strategy 3: Retainage Tax Deferral -->
+        <div class="strategy" data-strategy-id="retainage" data-tier="1" data-awareness="15-20%" data-universal="true">
+            <div class="strategy-header">
+                <h3>3. Retainage Tax Deferral <span class="universal-badge">UNIVERSAL</span></h3>
+                <span class="priority-badge">⭐⭐⭐ TOP PRIORITY</span>
+            </div>
+            
+            <span class="awareness">Awareness: 15-20%</span>
+            
+            <div class="value-box">
+                💰 Value: $30K-$150K timing benefit
+            </div>
+            
+            <p style="margin: 15px 0;"><strong>What It Is:</strong></p>
+            <p>Retainage is only taxable when you have unconditional right to receive it (substantial completion + final acceptance), not when billed. Most contractors pay taxes on $200K-$500K in uncollected retainage because QuickBooks defaults include it in revenue too early.</p>
+            
+            <div class="trigger-box">
+                <strong>🎯 Suggest When (Triggers):</strong>
+                <ul style="margin-top: 10px;">
+                    <li><strong>ALWAYS / UNIVERSAL</strong> - Every commercial contractor has retainage</li>
+                    <li>No specific signal required - applies to all accrual-basis contractors</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-box" data-benefit-text="Stop paying taxes on the $200K-$500K in retainage you haven't collected yet—properly defer until final payment received (most accrual-basis contractors get this wrong)">
+                <strong>📧 Email Benefit Line:</strong><br>
+                "Stop paying taxes on the $200K-$500K in retainage you haven't collected yet—properly defer until final payment received (most accrual-basis contractors get this wrong)"
+            </div>
+        </div>
+
+        <!-- Strategy 4: Bad Debt Look-Back -->
+        <div class="strategy" data-strategy-id="bad-debt" data-tier="1" data-awareness="10-12%" data-universal="true">
+            <div class="strategy-header">
+                <h3>4. Bad Debt 7-Year Look-Back <span class="universal-badge">UNIVERSAL</span></h3>
+                <span class="priority-badge">⭐⭐⭐ TOP PRIORITY</span>
+            </div>
+            
+            <span class="awareness">Awareness: 10-12%</span>
+            
+            <div class="value-box">
+                💰 Value: $20K-$100K in refunds
+            </div>
+            
+            <p style="margin: 15px 0;"><strong>What It Is:</strong></p>
+            <p>Bad debts have a 7-year statute to amend returns (not 3). Can write off uncollected receivables from 2018-2024 and amend old tax returns for refunds. Most wait for bankruptcy instead of writing off when collection efforts fail.</p>
+            
+            <div class="trigger-box">
+                <strong>🎯 Suggest When (Triggers):</strong>
+                <ul style="margin-top: 10px;">
+                    <li>Company 10+ years old (higher likelihood of old bad debts)</li>
+                    <li>ANY contractor with uncollected accounts receivable</li>
+                    <li>Universal applicability - most established companies have old AR</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-box" data-benefit-text="Write off old bad debts going back 7 years (not 3)—most contractors don't know bad debts have extended statute for refund claims">
+                <strong>📧 Email Benefit Line:</strong><br>
+                "Write off old bad debts going back 7 years (not 3)—most contractors don't know bad debts have extended statute for refund claims"
+            </div>
+        </div>
+
+        <!-- Strategy 5: Per Diem -->
+        <div class="strategy" data-strategy-id="per-diem" data-tier="1" data-awareness="5-8%">
+            <div class="strategy-header">
+                <h3>5. Per Diem for Extended Day Trips (AGC Position)</h3>
+                <span class="priority-badge">⭐⭐⭐ TOP PRIORITY</span>
+            </div>
+            
+            <span class="awareness">Awareness: 5-8%</span>
+            
+            <div class="value-box">
+                💰 Value: $50K-$200K annually
+            </div>
+            
+            <p style="margin: 15px 0;"><strong>What It Is:</strong></p>
+            <p>AGC takes the position that extended work days away from tax home (10+ hours, 50+ miles) qualify for per diem even without overnight stay. Roofing/storm restoration crews working distant jobs all day qualify at $68/day. Aggressive but defensible position.</p>
+            
+            <div class="trigger-box">
+                <strong>🎯 Suggest When (Triggers):</strong>
+                <ul style="margin-top: 10px;">
+                    <li>Service area 50+ miles from main office</li>
+                    <li>Multi-county or regional service territory</li>
+                    <li>Storm restoration or emergency services</li>
+                    <li>Customer reviews from distant locations</li>
+                    <li>Job postings mentioning travel</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-box" data-benefit-text="Pay field crews $68/day tax-free per diem on distant job sites (doesn't require overnight under AGC guidance)—20 workers × 200 days = $272K tax-free compensation">
+                <strong>📧 Email Benefit Line:</strong><br>
+                "Pay field crews $68/day tax-free per diem on distant job sites (doesn't require overnight under AGC guidance)—20 workers × 200 days = $272K tax-free compensation"
+            </div>
+        </div>
+
+        <!-- Strategy 6: Augusta Rule -->
+        <div class="strategy" data-strategy-id="augusta-rule" data-tier="1" data-awareness="10-15%">
+            <div class="strategy-header">
+                <h3>6. Augusta Rule (IRC §280A(g))</h3>
+                <span class="priority-badge">⭐⭐⭐ TOP PRIORITY</span>
+            </div>
+            
+            <span class="awareness">Awareness: 10-15%</span>
+            
+            <div class="value-box">
+                💰 Value: $10K-$30K annually
+            </div>
+            
+            <p style="margin: 15px 0;"><strong>What It Is:</strong></p>
+            <p>Rent your home to your business for meetings/events up to 14 days/year. Income is 100% tax-free to owner, business deducts expense. Must be legitimate business purpose (meetings, training, events) and fair market rate ($1,000-$3,000/day).</p>
+            
+            <div class="trigger-box">
+                <strong>🎯 Suggest When (Triggers):</strong>
+                <ul style="margin-top: 10px;">
+                    <li>Owner-operator identified (owner works in business)</li>
+                    <li>Family business (spouse involved, family members in team)</li>
+                    <li>Small team (under 30 employees suggests hands-on owner)</li>
+                    <li>Reviews mentioning owner by name</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-box" data-benefit-text="Rent your home to your business for 10 annual meetings at $1,500/day—receive $15,000 completely tax-free (Augusta Rule most owner-operators don't know exists)">
+                <strong>📧 Email Benefit Line:</strong><br>
+                "Rent your home to your business for 10 annual meetings at $1,500/day—receive $15,000 completely tax-free (Augusta Rule most owner-operators don't know exists)"
+            </div>
+        </div>
+
+        <!-- Strategy 7: LIFO -->
+        <div class="strategy" data-strategy-id="lifo" data-tier="1" data-awareness="3-5%">
+            <div class="strategy-header">
+                <h3>7. LIFO Inventory Method</h3>
+                <span class="priority-badge">⭐⭐ HIGH PRIORITY</span>
+            </div>
+            
+            <span class="awareness">Awareness: 3-5% (construction)</span>
+            
+            <div class="value-box">
+                💰 Value: $40K-$200K annually
+            </div>
+            
+            <p style="margin: 15px 0;"><strong>What It Is:</strong></p>
+            <p>Last-In-First-Out accounting assumes newest (most expensive) inventory used first. With 5-10% materials inflation, creates permanent tax deferral. Construction CPAs rarely suggest this (associate it with manufacturing). Irrevocable election but worth it in inflationary environment.</p>
+            
+            <div class="trigger-box">
+                <strong>🎯 Suggest When (Triggers):</strong>
+                <ul style="margin-top: 10px;">
+                    <li>Materials-intensive business (roofing, concrete, framing)</li>
+                    <li>Carrying $500K+ in inventory annually</li>
+                    <li>Primary services show high materials usage</li>
+                    <li>Roofing companies especially suitable</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-box" data-benefit-text="Turn materials inflation into tax savings with LIFO inventory accounting—$2M annual materials with 7% inflation = $140K higher COGS = $29K-$49K annual deferral">
+                <strong>📧 Email Benefit Line:</strong><br>
+                "Turn materials inflation into tax savings with LIFO inventory accounting—$2M annual materials with 7% inflation = $140K higher COGS = $29K-$49K annual deferral"
+            </div>
+        </div>
+
+        <h2 id="tier2">Tier 2: Secondary Priority (Strong Signal Required)</h2>
+
+        <!-- Strategy 8: R&D Credits -->
+        <div class="strategy" data-strategy-id="rnd-credits" data-tier="2" data-awareness="25%">
+            <div class="strategy-header">
+                <h3>8. R&D Tax Credits - Construction Methodology</h3>
+                <span class="priority-badge secondary-badge">SECONDARY PRIORITY</span>
+            </div>
+            
+            <span class="awareness">Awareness: 25% (design-build) / 10% (GCs)</span>
+            
+            <div class="value-box">
+                💰 Value: $150K-$750K annually
+            </div>
+            
+            <p style="margin: 15px 0;"><strong>What It Is:</strong></p>
+            <p>2024 IRS guidance expanded R&D credits to construction methodology improvements and value engineering. General contractors now qualify, not just MEP. Applies to estimating, design-build work, BIM development, and technical problem-solving.</p>
+            
+            <div class="trigger-box">
+                <strong>🎯 Suggest ONLY When (Triggers):</strong>
+                <ul style="margin-top: 10px;">
+                    <li><strong>Design-build services explicitly mentioned</strong></li>
+                    <li>Value engineering services</li>
+                    <li>BIM or 3D modeling capabilities</li>
+                    <li>In-house engineering or technical staff</li>
+                    <li>DO NOT suggest for basic installation/construction only</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-box" data-benefit-text="Claim $150K-$400K in R&D credits on your estimating and value engineering work—2024 IRS guidance opened doors for general contractors">
+                <strong>📧 Email Benefit Line:</strong><br>
+                "Claim $150K-$400K in R&D credits on your estimating and value engineering work—2024 IRS guidance opened doors for general contractors"
+            </div>
+        </div>
+
+        <!-- Strategy 9: Cost Segregation -->
+        <div class="strategy" data-strategy-id="cost-seg" data-tier="2" data-awareness="35-45%">
+            <div class="strategy-header">
+                <h3>9. Cost Segregation + Bonus Depreciation</h3>
+                <span class="priority-badge secondary-badge">SECONDARY PRIORITY</span>
+            </div>
+            
+            <span class="awareness">Awareness: 35-45%</span>
+            
+            <div class="value-box">
+                💰 Value: $50K-$500K per building
+            </div>
+            
+            <p style="margin: 15px 0;"><strong>What It Is:</strong></p>
+            <p>With 100% bonus depreciation restored January 2025, cost segregation value doubled overnight. Reclassify 15-25% of building components from 39-year to immediate write-off. 15-year look-back available.</p>
+            
+            <div class="trigger-box">
+                <strong>🎯 Suggest ONLY When (Triggers):</strong>
+                <ul style="margin-top: 10px;">
+                    <li><strong>Own building(s) confirmed via county property records</strong></li>
+                    <li>Building value $500K+ minimum</li>
+                    <li>Purchased within last 15 years</li>
+                    <li>DO NOT suggest if leasing facility</li>
+                    <li>Requires verification of ownership</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-box" data-benefit-text="Reclassify 15-25% of your warehouse to immediate write-off (100% bonus restored)—buildings up to 15 years old qualify for look-back studies">
+                <strong>📧 Email Benefit Line:</strong><br>
+                "Reclassify 15-25% of your warehouse to immediate write-off (100% bonus restored)—buildings up to 15 years old qualify for look-back studies"
+            </div>
+        </div>
+
+        <h2 id="selection">Benefit Selection Logic for AI Agents</h2>
+
+        <div class="selection-rule">
+            <h3>Priority Decision Tree</h3>
+            <ol style="margin-top: 15px;">
+                <li><strong>If government/school/hospital/nonprofit projects found in portfolio:</strong>
+                    <ul><li>Section 179D MUST be benefit #1 (always)</li></ul>
+                </li>
+                <li><strong>If service area 50+ miles OR storm/emergency work mentioned:</strong>
+                    <ul><li>Include Per Diem</li></ul>
+                </li>
+                <li><strong>If roofing/materials-intensive business type:</strong>
+                    <ul><li>Include LIFO OR Fuel Tax Credits</li></ul>
+                </li>
+                <li><strong>If owner-operator + family business:</strong>
+                    <ul><li>Include Augusta Rule</li></ul>
+                </li>
+                <li><strong>If company 10+ years old:</strong>
+                    <ul><li>Include Bad Debt Look-Back</li></ul>
+                </li>
+                <li><strong>If design-build capability explicitly visible:</strong>
+                    <ul><li>Consider R&D Credits (Tier 2)</li></ul>
+                </li>
+                <li><strong>If owns buildings confirmed via property records:</strong>
+                    <ul><li>Consider Cost Segregation (Tier 2)</li></ul>
+                </li>
+            </ol>
+        </div>
+
+        <div class="selection-rule">
+            <h3>Universal Fallbacks (When Signals Unclear)</h3>
+            <p style="margin-top: 15px;">Use these three when specific signals are not found:</p>
+            <ol style="margin-top: 10px;">
+                <li><strong>Fuel Tax Credits</strong> - Universal (every contractor uses generators/compressors)</li>
+                <li><strong>Retainage Deferral</strong> - Universal (every commercial contractor has retainage)</li>
+                <li><strong>Bad Debt Look-Back</strong> - Universal (every established contractor has old AR)</li>
+            </ol>
+        </div>
+
+        <h2 id="avoid">Strategies to AVOID in Cold Outreach</h2>
+
+        <div class="avoid-box">
+            <h3>❌ Never Suggest These (Too Common / 60%+ Awareness)</h3>
+            <ul style="margin-top: 15px;">
+                <li><strong>Bonus Depreciation / Section 179</strong> - 80% awareness, too common</li>
+                <li><strong>S-Corp Reasonable Compensation</strong> - 70% awareness, too basic</li>
+                <li><strong>Section 199A (QBI Deduction)</strong> - 60% awareness, they already know</li>
+                <li><strong>WOTC Screening</strong> - 60% aware, 30% implementing, overplayed</li>
+                <li><strong>Home Office Deduction</strong> - Too basic</li>
+                <li><strong>Vehicle Mileage</strong> - Everyone knows this</li>
+                <li><strong>Cell Phone Deductions</strong> - Too simple</li>
             </ul>
-            
-            <div class="savings">
-                <strong>💰 Estimated Tax Savings:</strong>
-                <ul style="margin-top: 10px;">
-                    <li><strong>Small ($5-10M):</strong> $500K equipment purchase = $175K tax savings (35% rate)</li>
-                    <li><strong>Medium ($10-25M):</strong> $2M equipment = $700K savings</li>
-                    <li><strong>Large ($25-50M):</strong> $6M equipment = $2.1M savings</li>
-                </ul>
-            </div>
-            
-            <span class="complexity easy">Easy Implementation</span>
-            
-            <p style="margin-top: 15px;"><strong>Authority:</strong> IRC §168(k), One Big Beautiful Bill Act 2025</p>
+            <p style="margin-top: 15px; font-weight: 600;">Reason: Generic CPAs already suggest these. We position as specialists who know the OBSCURE strategies.</p>
         </div>
 
-        <div class="strategy">
-            <h3>Strategy 2: Heavy Vehicle Sweet Spot - Full Deduction on Work Trucks</h3>
-            
-            <div class="hook">
-                💡 "Most roofing contractors don't realize F-250s and larger work trucks qualify for UNLIMITED immediate deductions while SUVs are capped at $31,300 — are you buying the right vehicles?"
-            </div>
-            
-            <p><strong>Target Segments:</strong></p>
-            <span class="segment">CEO-led</span>
-            <span class="segment">2-4 franchises</span>
-            
-            <p style="margin-top: 15px;"><strong>Detailed Explanation:</strong></p>
-            <p>Work trucks and vans with GVWR over 6,000 lbs AND cargo beds ≥6 feet OR no rear seating have NO LIMITATION on Section 179 or bonus depreciation. You can immediately deduct 100% of the purchase price. Heavy SUVs (6,000-14,000 lbs) are limited to $31,300 Section 179, though remaining balance qualifies for bonus depreciation.</p>
-            
-            <div class="savings">
-                <strong>💰 Estimated Tax Savings:</strong>
-                <ul style="margin-top: 10px;">
-                    <li><strong>$75K F-350:</strong> Full $75K deduction = $26,250 tax savings (35% rate)</li>
-                    <li><strong>Fleet of 5 trucks ($375K):</strong> $131,250 first-year savings</li>
-                    <li><strong>Compare to SUV:</strong> $90K Tahoe limited to $66,200 year 1 deduction</li>
-                </ul>
-            </div>
-            
-            <span class="complexity easy">Easy Implementation</span>
-            
-            <p style="margin-top: 15px;"><strong>Authority:</strong> IRC §179, §168(k), §280F</p>
-        </div>
+        <h2 id="regional">Regional Priority Adjustments</h2>
 
         <div class="strategy">
-            <h3>Strategy 3: Cost Segregation - Hidden Gold in Your Buildings</h3>
-            
-            <div class="hook">
-                💡 "If you own a warehouse or office worth $1M+, you're likely missing $40K-$500K in first-year tax deductions through cost segregation."
-            </div>
-            
-            <p><strong>Target Segments:</strong></p>
-            <span class="segment">2-4 franchises</span>
-            <span class="segment">5+ franchises</span>
-            
-            <p style="margin-top: 15px;"><strong>Detailed Explanation:</strong></p>
-            <p>Cost segregation engineering studies reclassify building components from 39-year real property to 5, 7, or 15-year personal property, dramatically accelerating depreciation. With 100% bonus depreciation restored, all reclassified property can be fully deducted in year one. Typical reclassification: 15-25% of building value.</p>
-            
-            <div class="savings">
-                <strong>💰 Estimated Tax Savings:</strong>
-                <ul style="margin-top: 10px;">
-                    <li><strong>$1.2M warehouse:</strong> $216K reclassified × 100% bonus = $75,600 savings (35% rate, less $12K study cost = $63,600 net)</li>
-                    <li><strong>$3.8M office/warehouse:</strong> $912K reclassified = $319,320 net savings</li>
-                    <li><strong>10-year NPV:</strong> Often 10:1 to 20:1 ROI</li>
-                </ul>
-            </div>
-            
-            <span class="complexity high">High Complexity</span>
-            
-            <p style="margin-top: 15px;"><strong>Authority:</strong> IRC §168(k), IRS Cost Segregation Audit Techniques Guide</p>
-        </div>
-
-        <h2 id="credits">Tax Credits (Immediate Cash Value)</h2>
-
-        <div class="strategy">
-            <h3>Strategy 6: Work Opportunity Tax Credit (WOTC)</h3>
-            
-            <div class="hook">
-                💡 "Each qualifying hire from veterans, ex-felons, or long-term unemployed generates $2,400-$9,600 in tax credits — are you screening for WOTC?"
-            </div>
-            
-            <p><strong>Target Segments:</strong></p>
-            <span class="segment">All segments</span>
-            
-            <p style="margin-top: 15px;"><strong>Detailed Explanation:</strong></p>
-            <p>WOTC provides federal tax credits for hiring individuals from 10 targeted groups facing employment barriers. Construction's high turnover and blue-collar positions make it ideal. Credits of 40% of first $6,000 wages ($2,400) are standard, with disabled veterans providing up to $9,600. Extended through December 31, 2025.</p>
-            
-            <p style="margin-top: 15px;"><strong>Qualification Triggers:</strong></p>
+            <h3>Southeast (FL, GA, SC, NC, AL, MS, LA, TN)</h3>
+            <p><strong>Boost Priority:</strong></p>
             <ul>
-                <li>New hires from qualifying groups (veterans, ex-felons, SNAP recipients, long-term unemployed)</li>
-                <li>Must complete Form 8850 by day of job offer</li>
-                <li>Submit to state agency within 28 days of start date</li>
-                <li>Employee works 120+ hours (400+ for full credit)</li>
+                <li>Per Diem (storm restoration work common)</li>
+                <li>Fuel Tax Credits (high generator usage after storms)</li>
+                <li>Florida R&D Credit (March 20-26 application window)</li>
+                <li>Augusta Rule (Florida no state income tax = double benefit)</li>
             </ul>
-            
-            <div class="savings">
-                <strong>💰 Estimated Tax Savings:</strong>
-                <ul style="margin-top: 10px;">
-                    <li><strong>20 qualifying hires annually:</strong> $48,000-$96,000</li>
-                    <li><strong>50 qualifying hires:</strong> $120,000-$240,000</li>
-                    <li><strong>Industry average:</strong> 10-15% of hires qualify</li>
-                    <li><strong>Systematic screening:</strong> 85-95% certification success</li>
-                </ul>
-            </div>
-            
-            <span class="complexity moderate">Low-Moderate Complexity</span>
-            
-            <p style="margin-top: 15px;"><strong>Authority:</strong> IRC §51, IRS Form 8850, extended through 12/31/2025</p>
         </div>
 
         <div class="strategy">
-            <h3>Strategy 7: R&D Tax Credits for Construction Innovation</h3>
-            
-            <div class="hook">
-                💡 "Your estimating, project management, and design-build work likely qualifies for $100K-$500K+ in annual R&D credits that 90% of contractors never claim."
-            </div>
-            
-            <p><strong>Target Segments:</strong></p>
-            <span class="segment">All segments, especially design-build</span>
-            
-            <p style="margin-top: 15px;"><strong>Detailed Explanation:</strong></p>
-            <p>Construction R&D credits apply to activities most contractors already do: developing innovative construction methods, value engineering, BIM development, custom HVAC/electrical systems, solving technical uncertainties, and design-build proposal work. Federal credit is 5-10% of qualifying expenses, with most states offering additional 3-15% credits that stack.</p>
-            
-            <div class="savings">
-                <strong>💰 Estimated Tax Savings:</strong>
-                <ul style="margin-top: 10px;">
-                    <li><strong>$5-10M revenue:</strong> $50K-$150K annually (federal + state)</li>
-                    <li><strong>$10-25M revenue:</strong> $150K-$350K annually</li>
-                    <li><strong>$25-50M revenue:</strong> $350K-$750K annually</li>
-                    <li><strong>Example:</strong> $115M MEP contractor averages $440K annually</li>
-                    <li><strong>Look-back available:</strong> Amend 3 prior years</li>
-                </ul>
-            </div>
-            
-            <span class="complexity high">Moderate-High Complexity</span>
-            
-            <p style="margin-top: 15px;"><strong>Authority:</strong> IRC §41, made permanent by PATH Act 2015</p>
-        </div>
-
-        <h2 id="entity">Entity Structure & Income Optimization</h2>
-
-        <div class="strategy">
-            <h3>Strategy 11: S-Corp Reasonable Compensation Optimization</h3>
-            
-            <div class="hook">
-                💡 "Owner-operators often overpay $15K-$40K annually in self-employment taxes by not properly structuring S-corp distributions vs. salary."
-            </div>
-            
-            <p><strong>Target Segments:</strong></p>
-            <span class="segment">CEO-led ($5-20M)</span>
-            
-            <p style="margin-top: 15px;"><strong>Detailed Explanation:</strong></p>
-            <p>S-corp owners must pay themselves "reasonable compensation" as W-2 wages (subject to 15.3% FICA taxes), but remaining profits can be distributed without FICA taxes. The sweet spot: salary at industry median for position, remaining profit as distributions. IRS scrutinizes too-low salaries, but most owners err on overpaying.</p>
-            
-            <div class="savings">
-                <strong>💰 Estimated Tax Savings:</strong>
-                <ul style="margin-top: 10px;">
-                    <li><strong>Example:</strong> $300K total profit</li>
-                    <li><strong>Wrong:</strong> All $300K as salary = $45,900 FICA</li>
-                    <li><strong>Right:</strong> $120K salary + $180K distribution = $18,360 FICA</li>
-                    <li><strong>Savings:</strong> $27,540 annually</li>
-                    <li><strong>Over 10 years:</strong> $275,400+</li>
-                </ul>
-            </div>
-            
-            <span class="complexity easy">Easy Implementation</span>
-            
-            <p style="margin-top: 15px;"><strong>Authority:</strong> IRC §1361-1368, IRS reasonable compensation guidelines</p>
+            <h3>Northeast (NY, NJ, PA, MA, CT, RI)</h3>
+            <p><strong>Boost Priority:</strong></p>
+            <ul>
+                <li>Sales tax exemptions on government/nonprofit work</li>
+                <li>Cost Segregation (high property values = bigger deductions)</li>
+                <li>Multi-state nexus planning (everyone works across state lines)</li>
+                <li>State R&D credits (NY 8%, MA strong programs)</li>
+            </ul>
         </div>
 
         <div class="strategy">
-            <h3>Strategy 12: QBI Deduction - The 20% You're Probably Missing</h3>
-            
-            <div class="hook">
-                💡 "Pass-through construction companies get an automatic 20% deduction on profits under Section 199A — but 30% of eligible contractors fail to claim it properly."
-            </div>
-            
-            <p><strong>Target Segments:</strong></p>
-            <span class="segment">All pass-through entities</span>
-            
-            <p style="margin-top: 15px;"><strong>Detailed Explanation:</strong></p>
-            <p>Section 199A provides a 20% deduction on Qualified Business Income for pass-through entities. Construction is NOT a Specified Service Trade or Business (SSTB), so it fully qualifies regardless of income level. The deduction is limited by the greater of: (1) 50% of W-2 wages paid, or (2) 25% of W-2 wages + 2.5% of unadjusted basis in qualified property.</p>
-            
-            <div class="savings">
-                <strong>💰 Estimated Tax Savings:</strong>
-                <ul style="margin-top: 10px;">
-                    <li><strong>$500K QBI:</strong> 20% = $100K deduction = $24,000-37,000 tax savings</li>
-                    <li><strong>$1M QBI:</strong> 20% = $200K deduction = $48,000-74,000 savings</li>
-                    <li><strong>$2M QBI:</strong> Often limited by W-2/property test, but still substantial</li>
-                </ul>
-            </div>
-            
-            <span class="complexity moderate">Easy-Moderate Complexity</span>
-            
-            <p style="margin-top: 15px;"><strong>Authority:</strong> IRC §199A, TCJA 2017, permanent provision</p>
-        </div>
-
-        <h2 id="summary">Quick Reference by Company Size</h2>
-
-        <div class="strategy">
-            <h3>Small CEO-Led Companies (20-50 employees, $5-12M)</h3>
-            <p><strong>Top 5 Priority Strategies:</strong></p>
-            <ol>
-                <li><strong>Section 179 & Bonus Depreciation</strong> - Immediate $50K-$200K savings</li>
-                <li><strong>WOTC</strong> - $20K-$50K with simple screening</li>
-                <li><strong>Home Office + Vehicle Mileage</strong> - $8K-$15K quick wins</li>
-                <li><strong>Section 199A (QBI)</strong> - Often overlooked, $20K-$60K</li>
-                <li><strong>Completed Contract Method</strong> - Tax deferral worth $30K-$100K</li>
-            </ol>
+            <h3>Southwest (TX, AZ, NM, OK)</h3>
+            <p><strong>Boost Priority:</strong></p>
+            <ul>
+                <li>Section 179D (large government construction markets)</li>
+                <li>Arizona R&D refundability (75% cash back for small businesses)</li>
+                <li>Texas Enterprise Zone credits ($2,500-$7,500 per employee)</li>
+                <li>Prevailing wage multipliers (significant government work)</li>
+            </ul>
         </div>
 
         <div class="strategy">
-            <h3>Medium Companies (2-4 franchises, 50-100 employees, $12-30M)</h3>
-            <p><strong>Top 5 Priority Strategies:</strong></p>
-            <ol>
-                <li><strong>R&D Tax Credits</strong> - $150K-$400K annually (federal + state)</li>
-                <li><strong>Cost Segregation Studies</strong> - $60K-$250K one-time per building</li>
-                <li><strong>WOTC at Scale</strong> - $80K-$200K with systematic screening</li>
-                <li><strong>Multi-Entity Structure</strong> - $50K-$150K in state tax savings</li>
-                <li><strong>LIFO Inventory Method</strong> - $40K-$100K annually in inflation hedge</li>
-            </ol>
+            <h3>West (CA, OR, WA, NV, UT, CO)</h3>
+            <p><strong>Boost Priority:</strong></p>
+            <ul>
+                <li>LIFO Inventory (high materials inflation on West Coast)</li>
+                <li>California R&D credits (15% + unlimited carryforward + transferable)</li>
+                <li>Utah R&D (stacks to 17.5%: 5% base + 5% university + 7.5% current-year)</li>
+                <li>Multi-state nexus management</li>
+            </ul>
         </div>
 
         <div class="strategy">
-            <h3>Larger Companies (5+ franchises, 100-200 employees, $30-50M)</h3>
-            <p><strong>Top 5 Priority Strategies:</strong></p>
-            <ol>
-                <li><strong>R&D Tax Credits</strong> - $400K-$750K+ annually (look-back captures $1.2M-$2.5M)</li>
-                <li><strong>Section 179D Commercial Buildings</strong> - $100K-$500K per major project</li>
-                <li><strong>Cost Segregation Portfolio</strong> - $300K-$1M across properties</li>
-                <li><strong>Transfer Pricing & State Nexus</strong> - $100K-$300K state optimization</li>
-                <li><strong>Prevailing Wage Multipliers</strong> - 5X credits on applicable projects</li>
-            </ol>
+            <h3>Midwest (OH, IN, IL, MI, WI, MN, IA)</h3>
+            <p><strong>Boost Priority:</strong></p>
+            <ul>
+                <li>Per Diem (large rural service territories)</li>
+                <li>Fuel Tax Credits (high equipment usage)</li>
+                <li>Completed Contract Method (under $29M threshold common)</li>
+                <li>Ohio R&D credit (7% + 8.5% carryforward)</li>
+            </ul>
+        </div>
+
+        <h2>Email Template Examples</h2>
+
+        <div class="template-example">
+            <h3>Universal Template (No Specific Signals)</h3>
+            <p><strong>Trigger Line:</strong> Saw [company] handles [commercial/residential] roofing projects.</p>
+            <p style="margin-top: 10px;"><strong>Three Benefits:</strong></p>
+            <ul>
+                <li>Get allocated $5/sq ft deductions from government/school projects you completed (179D deadline June 30, 2026)</li>
+                <li>Claim $0.24/gallon fuel tax credits on generators and compressors (Form 4136 most contractors never file)</li>
+                <li>Stop paying taxes on retainage you haven't collected yet (timing issue most accrual-basis contractors get this wrong)</li>
+            </ul>
+            <p style="margin-top: 10px;"><strong>CTA:</strong> If any of these would save you $50K+ in 2025 taxes, worth a quick chat?</p>
+        </div>
+
+        <div class="template-example">
+            <h3>With Strong Signals (Government + Storm + Materials)</h3>
+            <p><strong>Trigger Line:</strong> Saw your portfolio includes school roofing projects.</p>
+            <p style="margin-top: 10px;"><strong>Three Benefits:</strong></p>
+            <ul>
+                <li>Get allocated $5/sq ft deductions from those school projects you completed (179D designer allocation—deadline June 30, 2026)</li>
+                <li>Pay field crews $68/day tax-free per diem on distant storm restoration jobs (AGC position—doesn't require overnight)</li>
+                <li>Turn materials inflation into tax savings with LIFO inventory accounting ($2M materials = $29K-$49K annual deferral)</li>
+            </ul>
+            <p style="margin-top: 10px;"><strong>CTA:</strong> If any of these would save you $75K+ in 2025 taxes, worth a quick chat?</p>
         </div>
 
         <div style="margin-top: 40px; padding: 20px; background: #e3f2fd; border-radius: 5px;">
-            <h3>📧 Contact Tactical Accounting</h3>
-            <p>For a free tax savings assessment specific to your roofing or construction company, contact us at:</p>
-            <p><strong>Website:</strong> <a href="https://tactical-accounting.com/">tactical-accounting.com</a></p>
-            <p style="margin-top: 15px;"><em>This database contains 36+ specialized strategies. The full version includes all strategies with detailed implementation guides, qualification checklists, and email campaign templates.</em></p>
+            <h3>📧 For AI Agents: Data Extraction Format</h3>
+            <p style="margin-top: 10px;">Each strategy contains:</p>
+            <ul>
+                <li><code>data-strategy-id</code>: Unique identifier for each strategy</li>
+                <li><code>data-tier</code>: Priority tier (1 = always suggest if signal, 2 = only if strong signal)</li>
+                <li><code>data-awareness</code>: Industry awareness percentage</li>
+                <li><code>data-universal</code>: True if applies to all contractors</li>
+                <li><code>data-benefit-text</code>: Exact email benefit line to use</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Selection Algorithm:</strong></p>
+            <ol>
+                <li>Read prospect research signals</li>
+                <li>Match signals to trigger criteria in each strategy</li>
+                <li>Prioritize Tier 1 strategies over Tier 2</li>
+                <li>If government projects found → Section 179D must be #1</li>
+                <li>If no specific signals → use universal strategies (fuel credits, retainage, bad debt)</li>
+                <li>Extract benefit text from <code>data-benefit-text</code> attribute</li>
+                <li>Never suggest strategies in "Avoid" section</li>
+            </ol>
         </div>
+
+        <!-- Hidden data for AI scraping -->
+        <div class="data-attr" id="strategy-count">9</div>
+        <div class="data-attr" id="tier1-count">7</div>
+        <div class="data-attr" id="tier2-count">2</div>
+        <div class="data-attr" id="universal-count">3</div>
+        <div class="data-attr" id="avoid-count">7</div>
 
     </div>
 </body>
